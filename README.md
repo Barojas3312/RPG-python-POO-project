@@ -19,13 +19,13 @@ RPG-python-POO-project/
 
 ## How to Run
 ```bash
-git clone https://github.com/barojasfelixoscaralberto-source/RPG-python-POO-project.git
+git clone https://github.com/Barojas3312-source/RPG-python-POO-project.git
 cd RPG-python-POO-project
 python main.py
 ```
 
 ## Author
-Oscar Alberto Barojas Félix
+Barojas3312
 
 ## Status
 First OOP project, actively being refined as I continue learning.
